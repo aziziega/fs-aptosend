@@ -6,13 +6,12 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Wallet, Send, History, Shield, Zap } from "lucide-react"
 import { WalletSelector } from "@/components/wallet/WalletSelector"
-import { SendForm, type SendTransactionData } from "@/components/send-form"
-import { TransactionStatus, type Transaction } from "@/components/transaction-status"
-import { TransactionHistory } from "@/components/transaction-history"
+import { SendForm, type SendTransactionData } from "@/components/transaction/send-form"
+import { TransactionStatus, type Transaction } from "@/components/transaction/transaction-status"
+import { TransactionHistory } from "@/components/transaction/transaction-history"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { GasStationBanner } from "@/components/gas-station-banner"
 import { NotificationToast, type NotificationType } from "@/components/notification-toast"
-import { LoadingSpinner } from "@/components/loading-spinner"
 import { NetworkSelector, type NetworkType, NETWORKS } from "@/components/network/network-selector"
 
 // Types for Aptos wallet integration
@@ -214,7 +213,6 @@ export default function AptoSendHome() {
       <div className="min-h-screen bg-background flex items-center justify-center p-4">
         <div className="w-full max-w-md space-y-8">
           <div className="absolute top-4 right-4 flex items-center space-x-2">
-            <NetworkSelector currentNetwork={currentNetwork} onNetworkChange={handleNetworkChange} />
             {/* <ThemeToggle /> */}
           </div>
 

@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Wallet, Send, History, Shield, Zap } from "lucide-react"
-import { SendForm, type SendTransactionData } from "@/components/send-form"
-import { TransactionStatus, type Transaction } from "@/components/transaction-status"
-import { TransactionHistory } from "@/components/transaction-history"
+import { SendForm, type SendTransactionData } from "@/components/transaction/send-form"
+import { TransactionStatus, type Transaction } from "@/components/transaction/transaction-status"
+import { TransactionHistory } from "@/components/transaction/transaction-history"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { GasStationBanner } from "@/components/gas-station-banner"
 import { NotificationToast, type NotificationType } from "@/components/notification-toast"
@@ -34,7 +34,7 @@ interface NotificationState {
     message: string
 }
 
-export default function Home2() {
+export default function Dashboard() {
     const [isWalletConnected, setIsWalletConnected] = useState(false)
     const [walletInfo, setWalletInfo] = useState<WalletInfo | null>(null)
     const [isConnecting, setIsConnecting] = useState(false)

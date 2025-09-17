@@ -3,7 +3,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Book, Github, Wallet } from "lucide-react"
+import { Book, Github, Wallet, Zap } from "lucide-react"
 import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import { WalletSelector } from "./wallet/WalletSelector"
@@ -62,6 +62,12 @@ export default function Navigation() {
                             <Link href="/" aria-label="home" className="flex items-center space-x-2">
                                 <div className="text-2xl font-bold text-white flex items-center">
                                     <img src="/logo.png" alt="" className="w-20" />
+                                </div>
+                                <div className="flex items-center space-x-3">
+                                    <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                                        <Zap className="w-4 h-4 text-primary-foreground" />
+                                    </div>
+                                    <h1 className="text-xl font-bold text-foreground">AptoSend</h1>
                                 </div>
                             </Link>
                             {/* Menu mobile button bisa ditambah di sini jika ingin */}

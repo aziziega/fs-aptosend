@@ -2,7 +2,6 @@
 
 import { MessageBoard } from "@/components/MessageBoard";
 import { TransferAPT } from "@/components/transaction/TransferAPT";
-// Internal Components
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { useWallet } from "@aptos-labs/wallet-adapter-react";
 import AptoSendHome from "./_components/aptosendhome";
